@@ -1,0 +1,29 @@
+Tabela 2: Verificação do Balanceamento Experimental (Contagem deve ser 6)
+
+|    | Algoritmo      | Tamanho_Entrada   | Contagem_de_Tentativas   |
+|:---|:---------------|:------------------|:-------------------------|
+| 0  | Bubble Sort    | 100               | 6                        |
+| 1  | Bubble Sort    | 500               | 6                        |
+| 2  | Bubble Sort    | 1000              | 6                        |
+| 3  | Bubble Sort    | 5000              | 6                        |
+| 4  | Bubble Sort    | 10000             | 6                        |
+| 5  | Heap Sort      | 100               | 6                        |
+| 6  | Heap Sort      | 500               | 6                        |
+| 7  | Heap Sort      | 1000              | 6                        |
+| 8  | Heap Sort      | 5000              | 6                        |
+| 9  | Heap Sort      | 10000             | 6                        |
+| 10 | Insertion Sort | 100               | 6                        |
+| 11 | Insertion Sort | 500               | 6                        |
+| 12 | Insertion Sort | 1000              | 6                        |
+| 13 | Insertion Sort | 5000              | 6                        |
+| 14 | Insertion Sort | 10000             | 6                        |
+| 15 | Merge Sort     | 100               | 6                        |
+| 16 | Merge Sort     | 500               | 6                        |
+| 17 | Merge Sort     | 1000              | 6                        |
+| 18 | Merge Sort     | 5000              | 6                        |
+| 19 | Merge Sort     | 10000             | 6                        |
+| 20 | Quick Sort     | 100               | 6                        |
+| 21 | Quick Sort     | 500               | 6                        |
+| 22 | Quick Sort     | 1000              | 6                        |
+| 23 | Quick Sort     | 5000              | 6                        |
+| 24 | Quick Sort     | 10000             | 6                        |

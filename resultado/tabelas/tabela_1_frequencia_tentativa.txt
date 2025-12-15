@@ -1,0 +1,10 @@
+Tabela 1: Distribuição de Frequência da Variável Tentativa
+
+| Tentativa   | Frequência Absoluta   | Frequência Relativa (%)   |
+|:------------|:----------------------|:--------------------------|
+| 1           | 25                    | 16.67                     |
+| 2           | 25                    | 16.67                     |
+| 3           | 25                    | 16.67                     |
+| 4           | 25                    | 16.67                     |
+| 5           | 25                    | 16.67                     |
+| 6           | 25                    | 16.67                     |

@@ -1,0 +1,23 @@
+# Análise de Desempenho de Algoritmos de Ordenação
+# Dependências Python necessárias
+
+# Manipulação e análise de dados
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualização de dados
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilidades científicas
+scipy>=1.10.0
+
+# Processamento de dados
+openpyxl>=3.1.0  # Para ler arquivos Excel se necessário
+
+# Formatação de código (desenvolvimento)
+black>=23.0.0
+flake8>=6.0.0
+
+# Documentação
+jupyter>=1.0.0  # Para notebooks de análise interativa

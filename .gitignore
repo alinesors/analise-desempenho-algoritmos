@@ -1,0 +1,114 @@
+﻿# ============================================================================
+# Gitignore - Análise de Desempenho de Algoritmos de Ordenação
+# ============================================================================
+
+# -------------------------
+# Ambiente Virtual Python
+# -------------------------
+.venv/
+venv/
+env/
+ENV/
+.env
+.venv
+.ENV
+.env.local
+
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# -------------------------
+# Jupyter Notebook
+# -------------------------
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# -------------------------
+# IDE
+# -------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# -------------------------
+# OS
+# -------------------------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Linux
+*~
+
+# -------------------------
+# Dados e Resultados
+# -------------------------
+# Arquivos de dados grandes (manter estrutura, ignorar conteúdo)
+data/*.csv
+!data/base_dados_desempenho_algoritmos.csv  # Manter arquivo principal de dados
+data/*.xlsx
+data/*.json
+data/*.pkl
+data/raw/
+data/processed/
+
+# Resultados gerados (outputs dos scripts)
+resultado/
+resultados/
+output/
+outputs/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+
+# -------------------------
+# Logs e Temporários
+# -------------------------
+*.log
+logs/
+temp/
+tmp/
+.cache/
+.pytest_cache/
+
+# -------------------------
+# Configurações Locais
+# -------------------------
+config.local.py
+settings.local.py
+.env.local
